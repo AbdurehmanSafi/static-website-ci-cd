@@ -1,4 +1,5 @@
-name: Static Website CI/CD
+
+name: BLADESTORM CI/CD
 
 on:
   push:
@@ -11,20 +12,45 @@ on:
 
 jobs:
   build:
+    name: Build and Test Website
+
     runs-on: ubuntu-latest
+
+    environment: production
+
+    env:
+      WEBSITE_NAME: ${{ vars.WEBSITE_NAME }}
+      WEBSITE_VERSION: ${{ vars.WEBSITE_VERSION }}
+      DEPLOYMENT_ENV: ${{ vars.DEPLOYMENT_ENV }}
+      API_SECRET_KEY: ${{ secrets.API_SECRET_KEY }}
 
     steps:
       - name: Checkout Repository
         uses: actions/checkout@v4
 
-      - name: Check HTML File
+      - name: Display Website Variables
+        run: |
+          echo "Website: $WEBSITE_NAME"
+          echo "Version: $WEBSITE_VERSION"
+          echo "Environment: $DEPLOYMENT_ENV"
+
+      - name: Check Secret Availability
+        run: |
+          if [ -n "$API_SECRET_KEY" ]; then
+            echo "Secret successfully loaded!"
+          else
+            echo "Secret is missing!"
+            exit 1
+          fi
+
+      - name: Check HTML
         run: test -f index.html
 
-      - name: Check CSS File
+      - name: Check CSS
         run: test -f style.css
 
-      - name: Check JavaScript File
+      - name: Check JavaScript
         run: test -f script.js
 
-      - name: Build Successful
-        run: echo "Static Website CI/CD Pipeline Successful!"
+      - name: Workflow Success
+        run: echo "BLADESTORM CI/CD completed successfully!"
