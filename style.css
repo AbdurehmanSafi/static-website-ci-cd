@@ -659,3 +659,154 @@ footer p {
         text-align: center;
     }
 }
+/* ===== CYBER NEON THEME ===== */
+
+:root {
+    --red: #00e5ff;
+    --blue: #6366ff;
+    --purple: #c026ff;
+    --dark: #080b18;
+    --panel: #11182b;
+}
+
+body {
+    background: #080b18;
+    color: #f8fafc;
+}
+
+.navbar {
+    background: rgba(8, 11, 24, 0.96);
+    border-bottom: 1px solid #00e5ff33;
+}
+
+.logo span {
+    color: #00e5ff;
+}
+
+.navbar nav a:hover {
+    color: #00e5ff;
+}
+
+.hero {
+    background:
+        radial-gradient(ellipse at 80% 50%, #302064 0%, transparent 45%),
+        radial-gradient(ellipse at 10% 20%, #063d5b 0%, transparent 40%),
+        #080b18;
+}
+
+.hero h1 span {
+    background: linear-gradient(90deg, #00e5ff, #a855f7);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    text-shadow: none;
+}
+
+.hero-blade {
+    background: radial-gradient(circle, #00e5ff, #6366ff 50%, #a855f7);
+    border-color: #a5f3fc;
+    box-shadow: 0 0 55px #00e5ff99;
+}
+
+.energy-ring {
+    border-color: #00e5ff99;
+}
+
+.floating-label,
+.red {
+    background: linear-gradient(90deg, #06b6d4, #7c3aed);
+}
+
+.blades {
+    background: #0c1222;
+}
+
+.blade-card {
+    background: linear-gradient(145deg, #151e35, #101426);
+    border-color: #ffffff15;
+}
+
+.red-card:hover,
+.blue-card:hover,
+.purple-card:hover {
+    border-color: #00e5ff;
+    box-shadow: 0 0 25px #00e5ff22;
+}
+
+.red-art {
+    background: radial-gradient(circle, #164e83, #111827);
+}
+
+.blue-art {
+    background: radial-gradient(circle, #075985, #101827);
+}
+
+.purple-art {
+    background: radial-gradient(circle, #6b21a8, #191222);
+}
+
+.red-card .power-bar span,
+.blue-card .power-bar span,
+.purple-card .power-bar span {
+    background: linear-gradient(90deg, #06b6d4, #a855f7);
+}
+
+.blade-card button:hover {
+    background: linear-gradient(90deg, #0891b2, #7c3aed);
+}
+
+.arena-section {
+    background: radial-gradient(ellipse at center, #172554, transparent 70%), #080b18;
+}
+
+.arena,
+.scoreboard {
+    background: #11182b;
+    border-color: #00e5ff44;
+}
+
+.arena-top {
+    background: #17223b;
+}
+
+.fighter-blade {
+    background: radial-gradient(circle, #22d3ee, #2563eb, #312e81);
+    border-color: #67e8f9;
+    box-shadow: 0 0 30px #00e5ff77;
+}
+
+.enemy {
+    background: radial-gradient(circle, #e879f9, #7c3aed, #312e81);
+    border-color: #e879f9;
+}
+
+.vs {
+    color: #00e5ff;
+    text-shadow: 0 0 25px #00e5ff;
+}
+
+.launch-btn {
+    background: linear-gradient(90deg, #0891b2, #7c3aed);
+    box-shadow: 0 0 25px #6366f155;
+}
+
+.launch-btn:hover {
+    box-shadow: 0 0 35px #00e5ff88;
+}
+
+.scoreboard strong {
+    color: #00e5ff;
+}
+
+.about {
+    background: #10172b;
+}
+
+.about h2 em {
+    color: #00e5ff;
+}
+
+.contact,
+footer {
+    background: #080b18;
+}
